@@ -37,6 +37,11 @@ tek ekran üzerinden sade ve anlaşılır bir arayüzle sunulur.
 
 ---
 
+## 👥 Geliştiriciler
+Bu proje Eko Pusula çalışma grubu tarafından Kırklareli Üniversitesi Turizm ve Çevre dersi proje çalışması olarak hazırlanmıştır.
+
+---
+
 ## 📁 Proje Yapısı
 
 ```text
@@ -46,5 +51,4 @@ eko-pusula/
 ├── script.js       # Durak verileri, URL yönlendirme ve dinamik QR üretimi
 └── images/         # Duraklara ait görsel varlıklar
 
-## 👥 Geliştiriciler
-Bu proje Eko Pusula çalışma grubu tarafından Kırklareli Üniversitesi Turizm ve Çevre dersi proje çalışması olarak hazırlanmıştır.
+
