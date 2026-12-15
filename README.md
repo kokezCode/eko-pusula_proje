@@ -2,7 +2,7 @@
 
 **Eko Pusula**, **Turizm ve Çevre** dersi kapsamında geliştirilen fiziksel sürdürülebilir turizm maketini dijital ortamla birleştiren, **QR kod tabanlı ve mobil uyumlu (responsive)** bir web uygulamasıdır.
 
-🔗 **Canlı Demo:** [https://kullaniciadin.github.io/eko-pusula/](https://kullaniciadin.github.io/eko-pusula/)
+🔗 **Canlı Demo:** https://kokezcode.github.io/eko-pusula_proje/
 
 ---
 
