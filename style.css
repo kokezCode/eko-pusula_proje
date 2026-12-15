@@ -11,7 +11,7 @@ body {
   background-color: var(--eco-bg);
   color: var(--eco-text);
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .text-eco-dark {
@@ -23,7 +23,7 @@ body {
   background-color: var(--eco-soft);
   color: var(--eco-dark);
   font-weight: 600;
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   padding: 0.4em 0.85em;
   border-radius: 50rem;
 }
@@ -34,29 +34,29 @@ body {
   background-color: #ffffff;
 }
 
-/* Sol Sütun Görseli: Sağdaki içerik yüksekliğine tam uyum sağlar */
+/* Mobil Görsel: Tam genişlikte, sıkışmadan ve ekranı boğmadan görünür */
 .durak-img {
   width: 100%;
-  height: 100%;
+  height: 235px;
   object-fit: cover;
-  object-position: center;
+  object-position: center 55%;
   display: block;
 }
 
-/* Motivasyon Mesajı Kutusu (Mobil öncelikli kompakt boyut) */
+/* Motivasyon Mesajı Kutusu */
 .motivasyon-kutu {
   background-color: var(--eco-soft);
-  border-left: 3px solid var(--eco-primary);
-  padding: 0.65rem 0.8rem;
-  border-radius: 0.45rem;
+  border-left: 4px solid var(--eco-primary);
+  padding: 0.85rem 1rem;
+  border-radius: 0.5rem;
   color: var(--eco-dark);
-  font-size: 0.82rem;
+  font-size: 0.92rem;
   font-weight: 500;
 }
 
 /* Alt Bölüm Başlıkları */
 .section-title {
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.03em;
@@ -65,33 +65,33 @@ body {
 
 /* Kazanım Maddeleri */
 .eco-list {
-  padding-left: 1rem;
+  padding-left: 1.15rem;
   margin-bottom: 0;
-  font-size: 0.8rem;
+  font-size: 0.9rem;
 }
 
 .eco-list li {
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.4rem;
 }
 
 /* SDG Amaç Etiketleri */
 .sdg-pill {
   background-color: var(--eco-primary);
   color: #ffffff;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 500;
-  padding: 0.25rem 0.55rem;
-  border-radius: 0.4rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 0.45rem;
 }
 
 /* Alt Durak Geçiş Butonları */
 .durak-btn {
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   border-radius: 50rem;
   border: 1px solid #c5d6c3;
   background-color: #ffffff;
   color: var(--eco-dark);
-  padding: 0.25rem 0.65rem;
+  padding: 0.25rem 0.7rem;
   text-decoration: none;
   transition: background-color 0.2s;
 }
@@ -103,25 +103,15 @@ body {
   color: #ffffff;
 }
 
-/* Tablet ve Bilgisayar Ekranları İçin Ferah Ölçekleme */
+/* Tablet ve Bilgisayar Ekranları: Yan Yana Tam Boy Görsel */
 @media (min-width: 768px) {
+  .durak-img {
+    height: 100%;
+    object-position: center;
+  }
+
   .motivasyon-kutu {
-    border-left-width: 4px;
     padding: 1rem 1.15rem;
-    font-size: 0.95rem;
-  }
-
-  .section-title {
-    font-size: 0.88rem;
-  }
-
-  .eco-list {
-    padding-left: 1.2rem;
-    font-size: 0.92rem;
-  }
-
-  .sdg-pill {
-    font-size: 0.82rem;
-    padding: 0.35rem 0.75rem;
+    font-size: 0.96rem;
   }
 }

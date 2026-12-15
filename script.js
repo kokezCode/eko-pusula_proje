@@ -1,4 +1,4 @@
-// 6 Turizm Durağının Verileri (İngilizce görsel dosya adlarıyla güncellendi)
+// Turizm Durağının Verileri 
 const DURAKLAR = {
   "eko-turizm": {
     baslik: "Eko-Turizm (Kamp Alanı)",
@@ -148,7 +148,7 @@ function altMenuyuOlustur(aktifAnahtar) {
   });
 }
 
-// 6 durak için otomatik QR kod üretir
+// durak için otomatik QR kod üretir
 function qrPaneliniHazirla() {
   const toggleBtn = document.getElementById("qr-toggle-btn");
   const qrPanel = document.getElementById("qr-panel");
