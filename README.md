@@ -37,8 +37,9 @@ tek ekran üzerinden sade ve anlaşılır bir arayüzle sunulur.
 
 ---
 
-## 👥 Geliştiriciler
-Bu proje Eko Pusula çalışma grubu tarafından Kırklareli Üniversitesi Turizm ve Çevre dersi proje çalışması olarak hazırlanmıştır.
+## 📌 Proje Bilgisi
+
+**Kırklareli Üniversitesi** *Turizm ve Çevre* dersi proje çalışması kapsamında geliştirilmiştir.
 
 ---
 
