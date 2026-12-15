@@ -45,3 +45,6 @@ eko-pusula/
 ├── style.css       # Özel çevreci tema ve mobil/masaüstü düzen stilleri
 ├── script.js       # Durak verileri, URL yönlendirme ve dinamik QR üretimi
 └── images/         # Duraklara ait görsel varlıklar
+
+## 👥 Geliştiriciler
+Bu proje Eko Pusula çalışma grubu tarafından Kırklareli Üniversitesi Turizm ve Çevre dersi proje çalışması olarak hazırlanmıştır.
