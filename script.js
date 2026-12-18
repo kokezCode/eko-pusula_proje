@@ -60,9 +60,11 @@ const DURAKLAR = {
     etkiler: [
       "Asma köprü ve işaretli patikalar kullanılarak toprak sıkışması ve erozyon önlendi.",
       "Motorlu arazi araçları yerine yürüyüş ve zipline ile hava ve gürültü kirliliği engellendi.",
+      "Engelsiz köprü ve yürüyüş yollarıyla doğa deneyimine eşit katılım desteklendi.",
       "Yaban hayatının doğal yaşam koridorlarına zarar verilmeden doğa gözlemi yapıldı."
     ],
     sdg: [
+      "Amaç 10: Eşitsizliklerin Azaltılması"
       "Amaç 15: Karasal Yaşam",
       "Amaç 3: Sağlık ve Kaliteli Yaşam"
     ]
