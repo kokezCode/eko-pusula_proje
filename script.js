@@ -42,11 +42,11 @@ const DURAKLAR = {
     etkiler: [
       "Belirlenen gezi rotaları sayesinde antik taş dokusu ve tarihi kalıntılar aşınmadan korundu.",
       "Uzak taşımacılık yerine yerel ürünler tercih edilerek karbon ayak izi düşürüldü.",
-      "Kültürel miras bilinciyle sürdürülebilir topluluk kalkınması desteklendi."
+      "Düz ahşap gezi yolu sayesinde tarihi mirasa engelsiz erişim sağlandı."
     ],
     sdg: [
       "Amaç 11: Sürdürülebilir Şehirler ve Topluluklar",
-      "Amaç 8: İnsana Yakışır İş ve Ekonomik Büyüme"
+      "Amaç 10: Eşitsizliklerin Azaltılması"
     ]
   },
 
@@ -80,7 +80,7 @@ const DURAKLAR = {
     ],
     sdg: [
       "Amaç 7: Erişilebilir ve Temiz Enerji",
-      "Amaç 13: İklim Eylemi"
+      
     ]
   },
 
