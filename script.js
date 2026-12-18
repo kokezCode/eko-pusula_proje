@@ -1,4 +1,4 @@
-// Turizm Durağının Verileri 
+// 6 Turizm Durağının Verileri
 const DURAKLAR = {
   "eko-turizm": {
     baslik: "Eko-Turizm (Kamp Alanı)",
@@ -7,7 +7,7 @@ const DURAKLAR = {
       "Doğanın kucağına iz bırakmadan adım attığın için teşekkür ederiz! Beton yapılar yerine gökyüzünü, yapay ışıklar yerine yıldızları seçerek doğayla uyumlu bir mola verdin ve çevre tahribatını azalttın.",
     etkiler: [
       "Kalıcı yapı ve betonlaşma baskısı önlenerek doğal habitat korundu.",
-      "Tek kullanımlık plastikler yerine yeniden kullanılabilir kamp ekipmanlarıyla atık sıfırlandı.",
+      "Geri dönüşüm kutuları ve yeniden kullanılabilir kamp ekipmanlarıyla atık sıfırlandı.",
       "Güneş enerjili aydınlatmalarla fosil yakıt tüketimi engellendi."
     ],
     sdg: [
@@ -23,14 +23,14 @@ const DURAKLAR = {
       "Denizin ve kıyının ritmine saygı duyduğun için teşekkür ederiz! Ahşap yürüyüş yollarını kullanarak kumulları ve deniz canlılarının yuvalarını korudun; arkanda atık bırakmayarak mavi ekosisteme nefes oldun.",
     etkiler: [
       "Yükseltilmiş ahşap yollar sayesinde kıyı bitki örtüsü ve kumullar ezilmekten kurtarıldı.",
-      "Sıfır atık duyarlılığıyla denizlerin plastik ve mikroplastik kirliliği önlendi.",
       "Engelli dostu ahşap yürüyüş yollarıyla herkesin kıyıya eşit ve güvenli erişimi sağlandı.",
+      "Sıfır atık duyarlılığıyla denizlerin plastik ve mikroplastik kirliliği önlendi.",
       "Kürek ve kano gibi motorsuz aktivitelerle su altı gürültüsü ve yakıt kirliliği engellendi."
     ],
     sdg: [
-      "Amaç 10: Eşitsizliklerin Azaltılması"
       "Amaç 14: Sudaki Yaşam",
-      "Amaç 12: Sorumlu Üretim ve Tüketim"
+      "Amaç 12: Sorumlu Üretim ve Tüketim",
+      "Amaç 10: Eşitsizliklerin Azaltılması"
     ]
   },
 
@@ -42,13 +42,11 @@ const DURAKLAR = {
     etkiler: [
       "Belirlenen gezi rotaları sayesinde antik taş dokusu ve tarihi kalıntılar aşınmadan korundu.",
       "Uzak taşımacılık yerine yerel ürünler tercih edilerek karbon ayak izi düşürüldü.",
-      "Engelli dostu ahşap yürüyüş yollarıyla herkesin eşit ve güvenli erişimi sağlandı.",
       "Kültürel miras bilinciyle sürdürülebilir topluluk kalkınması desteklendi."
     ],
     sdg: [
-      "Amaç 10: Eşitsizliklerin Azaltılması",
-      "Amaç 11: Sürdürülebilir Şehirler ve Topluluklar"
-
+      "Amaç 11: Sürdürülebilir Şehirler ve Topluluklar",
+      "Amaç 8: İnsana Yakışır İş ve Ekonomik Büyüme"
     ]
   },
 
@@ -59,14 +57,14 @@ const DURAKLAR = {
       "Doğanın kurallarına uyarak heyecanı deneyimlediğin için teşekkür ederiz! İşaretli patikalardan sapmayarak yaban hayatını korudun ve motorlu araçlar yerine kendi enerjinle keşfederek karbon salımını sıfırda tuttun.",
     etkiler: [
       "Asma köprü ve işaretli patikalar kullanılarak toprak sıkışması ve erozyon önlendi.",
-      "Motorlu arazi araçları yerine yürüyüş ve zipline ile hava ve gürültü kirliliği engellendi.",
       "Engelsiz köprü ve yürüyüş yollarıyla doğa deneyimine eşit katılım desteklendi.",
+      "Motorlu arazi araçları yerine yürüyüş ve zipline ile hava ve gürültü kirliliği engellendi.",
       "Yaban hayatının doğal yaşam koridorlarına zarar verilmeden doğa gözlemi yapıldı."
     ],
     sdg: [
-      "Amaç 10: Eşitsizliklerin Azaltılması"
       "Amaç 15: Karasal Yaşam",
-      "Amaç 3: Sağlık ve Kaliteli Yaşam"
+      "Amaç 3: Sağlık ve Kaliteli Yaşam",
+      "Amaç 10: Eşitsizliklerin Azaltılması"
     ]
   },
 
@@ -82,19 +80,19 @@ const DURAKLAR = {
     ],
     sdg: [
       "Amaç 7: Erişilebilir ve Temiz Enerji",
-      
+      "Amaç 13: İklim Eylemi"
     ]
   },
 
   "surdurulebilir-otel": {
-    baslik: "Sürdürülebilir Otel (Kompost & Atık Su Arıtma)",
+    baslik: "Sürdürülebilir Otel (Kompost & Atık Su)",
     gorsel: "images/sustainable_hotel.jpeg",
     motivasyon:
-      "Döngüsel ve doğa dostu bir konaklama modelini incelediğin için teşekkür ederiz! Organik atıkların kompostla toprağa döndüğü, atık suların bitkisel arıtmayla kazanıldığı sıfır atık bir ekosisteme ortak oldun.",
+      "Döngüsel ve doğa dostu bir konaklama modelini incelediğin için teşekkür ederiz! Organik atıkların kompostla toprağa döndüğü, atık suların ayrıştırılarak yeniden kazanıldığı sıfır atık bir ekosisteme ortak oldun.",
     etkiler: [
       "Kompost Alanı: Mutfak ve bahçe atıkları doğal gübreye dönüştürülerek çöp yükü sıfırlandı.",
       "Ekim Alanı: Otel bahçesinde üretilen gıdalarla nakliye kaynaklı karbon salımı azaltıldı.",
-      "Atık Su Arıtma: Atık sular arıtılarak sulamada yeniden kullanıldı."
+      "Atık Su Yönetimi: Temiz ve kirli sular ayrıştırılarak su kaynaklarının korunması ve yeniden kullanımı desteklendi."
     ],
     sdg: [
       "Amaç 12: Sorumlu Üretim ve Tüketim",
@@ -106,7 +104,6 @@ const DURAKLAR = {
 
 // Sayfa yüklendiğinde çalışacak ana akış
 document.addEventListener("DOMContentLoaded", () => {
-  // Adres çubuğundaki '?durak=' değerini okur (Boşsa 'eko-turizm' açılır)
   const params = new URLSearchParams(window.location.search);
   const secilenAnahtar = params.get("durak");
   const aktifAnahtar = DURAKLAR[secilenAnahtar] ? secilenAnahtar : "eko-turizm";
@@ -116,7 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
   qrPaneliniHazirla();
 });
 
-// Seçilen durağın bilgilerini HTML'deki ilgili alanlara yazar
+// Seçilen durağın bilgilerini HTML elemanlarına yerleştirir
 function duragiGoster(anahtar) {
   const veri = DURAKLAR[anahtar];
 
@@ -128,13 +125,11 @@ function duragiGoster(anahtar) {
 
   document.getElementById("durak-motivasyon").textContent = veri.motivasyon;
 
-  // Kazanım maddelerini listeye dönüştürür
   const etkiListesi = document.getElementById("durak-etkiler");
   etkiListesi.innerHTML = veri.etkiler
     .map((madde) => `<li>${madde}</li>`)
     .join("");
 
-  // SDG amaçlarını rozet (pill) olarak ekler
   const sdgAlani = document.getElementById("durak-sdg");
   sdgAlani.innerHTML = veri.sdg
     .map((amac) => `<span class="sdg-pill">${amac}</span>`)
@@ -154,7 +149,7 @@ function altMenuyuOlustur(aktifAnahtar) {
   });
 }
 
-// durak için otomatik QR kod üretir
+// 6 durak için otomatik QR kod üretir
 function qrPaneliniHazirla() {
   const toggleBtn = document.getElementById("qr-toggle-btn");
   const qrPanel = document.getElementById("qr-panel");
@@ -164,7 +159,6 @@ function qrPaneliniHazirla() {
   toggleBtn.addEventListener("click", () => {
     qrPanel.classList.toggle("d-none");
 
-    // Sadece ilk tıklamada QR kodları üretir (tekrar basınca çoğaltmaz)
     if (!olusturuldu) {
       const temelUrl = window.location.origin + window.location.pathname;
 
