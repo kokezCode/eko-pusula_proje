@@ -24,9 +24,11 @@ const DURAKLAR = {
     etkiler: [
       "Yükseltilmiş ahşap yollar sayesinde kıyı bitki örtüsü ve kumullar ezilmekten kurtarıldı.",
       "Sıfır atık duyarlılığıyla denizlerin plastik ve mikroplastik kirliliği önlendi.",
+      "Engelli dostu ahşap yürüyüş yollarıyla herkesin kıyıya eşit ve güvenli erişimi sağlandı.",
       "Kürek ve kano gibi motorsuz aktivitelerle su altı gürültüsü ve yakıt kirliliği engellendi."
     ],
     sdg: [
+      "Amaç 10: Eşitsizliklerin Azaltılması"
       "Amaç 14: Sudaki Yaşam",
       "Amaç 12: Sorumlu Üretim ve Tüketim"
     ]
@@ -40,11 +42,13 @@ const DURAKLAR = {
     etkiler: [
       "Belirlenen gezi rotaları sayesinde antik taş dokusu ve tarihi kalıntılar aşınmadan korundu.",
       "Uzak taşımacılık yerine yerel ürünler tercih edilerek karbon ayak izi düşürüldü.",
+      "Engelli dostu ahşap yürüyüş yollarıyla herkesin eşit ve güvenli erişimi sağlandı.",
       "Kültürel miras bilinciyle sürdürülebilir topluluk kalkınması desteklendi."
     ],
     sdg: [
-      "Amaç 11: Sürdürülebilir Şehirler ve Topluluklar",
-      "Amaç 8: İnsana Yakışır İş ve Ekonomik Büyüme"
+      "Amaç 10: Eşitsizliklerin Azaltılması",
+      "Amaç 11: Sürdürülebilir Şehirler ve Topluluklar"
+
     ]
   },
 
@@ -76,7 +80,7 @@ const DURAKLAR = {
     ],
     sdg: [
       "Amaç 7: Erişilebilir ve Temiz Enerji",
-      "Amaç 13: İklim Eylemi"
+      
     ]
   },
 
